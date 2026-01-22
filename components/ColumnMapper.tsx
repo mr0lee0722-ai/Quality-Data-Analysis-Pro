@@ -124,7 +124,7 @@ export const ColumnMapper: React.FC<Props> = ({ monthlyData, isOpen, onClose, on
                 value={activeSheet}
                 onChange={(e) => setActiveSheet(e.target.value)}
               >
-                {monthlyData.workbook.SheetNames.map(name => (
+                {monthlyData.workbook.SheetNames.map((name: string) => (
                   <option key={name} value={name}>{name}</option>
                 ))}
               </select>
