@@ -1,0 +1,5 @@
+{
+  "name": "Quality Data Analysis Pro",
+  "description": "A comprehensive quality control data analysis tool allowing Excel uploads, column mapping, and interactive visualization of defect rates and personnel performance.",
+  "requestFramePermissions": []
+}
